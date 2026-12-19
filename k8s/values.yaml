@@ -1,0 +1,5 @@
+name: random-message
+replicas: 2
+image: <+artifacts.primary.image>
+version: <+artifacts.primary.tag>
+envName: <+env.name>
